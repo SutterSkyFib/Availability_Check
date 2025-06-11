@@ -1,0 +1,7 @@
+python3
+
+psycopg2-binary
+pandas
+python-dotenv
+requests
+googlemaps
